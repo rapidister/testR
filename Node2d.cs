@@ -12,5 +12,6 @@ public partial class Node2d : Node2D
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
+		Console.WriteLine("hello world");
 	}
 }
